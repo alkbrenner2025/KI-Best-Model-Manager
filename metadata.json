@@ -1,0 +1,5 @@
+{
+  "name": "AI Nexus - Multi-Model Router",
+  "description": "A smart AI interface that queries multiple models and selects the best response.",
+  "requestFramePermissions": []
+}
